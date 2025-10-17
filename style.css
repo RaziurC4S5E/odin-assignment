@@ -133,6 +133,41 @@ figcaption {
     text-align: center;
 }
 
+.cont4 {
+    display: flex;
+    justify-content: center;
+}
+
+.cont4-main {
+    display: flex;
+    background-color: royalblue;
+    gap: 6px;
+    height: auto;
+    width: 500px;
+    margin: 25px;
+    border-radius: 8px;
+    justify-content: space-between;
+    padding: 8px 12px;
+    align-items: center;
+}
+
+.cont4-main-left {
+    color: white;
+    text-align: left;
+
+}
+
+.cont4-signup {
+    flex-shrink: 1;
+    background-color: royalblue;
+    color: white;
+    border-radius: 8px;
+    width: 80px;
+    height: 30px;
+    flex-wrap: wrap;
+    border: 2px solid white;
+}
+
 .footer {
     text-align: center;
     color: white;

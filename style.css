@@ -115,6 +115,24 @@ img {
     border-radius: 8px;
 }
 
+.cont3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #E5E7EB;
+}
+
+blockquote {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    text-align: center;
+}
+
+figcaption {
+    text-align: center;
+}
+
 .footer {
     text-align: center;
     color: white;

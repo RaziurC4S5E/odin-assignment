@@ -3,6 +3,8 @@ body {
     flex-direction: column;
     border: none;
     justify-content: space-between;
+    margin: auto;
+    
 }
 
 .header {
@@ -10,6 +12,7 @@ body {
     color: white;
     display: flex;
     justify-content: space-between;
+    height: 24%;
 }
 
 .logo {
@@ -32,6 +35,52 @@ a {
     text-decoration: none;
     color: white;
     font-size: 12px;
+}
+
+.cont1 {
+    display: flex;
+    background: #1f2937;
+    height: 25%;
+    justify-content: center;
+    padding: 15px 20px;
+}
+
+.left-cont1 {
+    display: flex;
+    flex-direction: column;
+    margin-right: 25%;
+}
+
+.left-cont1-header {
+    color: white;
+    font-size: 48px;
+    font-weight: bold;
+    /* flex-wrap: wrap; */
+}
+
+.left-cont1-text {
+    justify-content: left;
+    color: lightgray;
+    font-size: 14px;
+    margin: 5px;
+}
+
+.signup-button {
+    flex-shrink: 1;
+    background-color: royalblue;
+    color: white;
+    border-radius: 8px;
+    width: 80px;
+    flex-wrap: wrap;
+}
+
+img {
+    border: 2px solid gray;
+    height: 150px;
+    width: 300px;
+    margin: 8px;
+    background-color: lightgray;
+    text-align: center;
 }
 
 .footer {
